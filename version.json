@@ -1,7 +1,7 @@
 {
-  "version": "1.12.0",
-  "page": "https://github.com/MTAG-tools/mt-downloader/releases/tag/v1.12.0",
-  "zip": "https://github.com/MTAG-tools/mt-downloader/releases/download/v1.12.0/MT-Downloader-1.12.0.zip",
-  "notes": "Справжні назви треків Suno замість «Create _ Suno». Інструкція «Як оновити» зі скріншотами.",
+  "version": "1.13.0",
+  "page": "https://github.com/MTAG-tools/mt-downloader/releases/tag/v1.13.0",
+  "zip": "https://github.com/MTAG-tools/mt-downloader/releases/download/v1.13.0/MT-Downloader-1.13.0.zip",
+  "notes": "Спрощені налаштування (лише потрібні пункти), мови: українська та англійська, у шаблонах — тільки MT-Downloader. В інструкції «Як оновити» з'явилося коротке відео.",
   "date": "2026-12-15"
 }
