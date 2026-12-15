@@ -1,7 +1,7 @@
 {
-  "version": "1.11.0",
-  "page": "https://github.com/MTAG-tools/mt-downloader/releases/tag/v1.11.0",
-  "zip": "https://github.com/MTAG-tools/mt-downloader/releases/download/v1.11.0/MT-Downloader-1.11.0.zip",
-  "notes": "Перша версія з перевіркою оновлень. Вибір формату MP3/WAV/M4A на картці та у списку, розмір і бітрейт, Suno у WAV/MP3.",
+  "version": "1.12.0",
+  "page": "https://github.com/MTAG-tools/mt-downloader/releases/tag/v1.12.0",
+  "zip": "https://github.com/MTAG-tools/mt-downloader/releases/download/v1.12.0/MT-Downloader-1.12.0.zip",
+  "notes": "Справжні назви треків Suno замість «Create _ Suno». Інструкція «Як оновити» зі скріншотами.",
   "date": "2026-12-15"
 }
